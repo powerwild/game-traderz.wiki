@@ -34,7 +34,7 @@
 | req_game_id    | integer        | not null, FK(game)|
 | rec_game_id    | integer        | FK(game)         |
 | status         | string         | not null         |
-| req_returned   | boolean        |                  |
-| rec_returned   | boolean        |                  |
+| req_returned   | boolean        | default: False   |
+| rec_returned   | boolean        | default: False   |
 | created_at     | datetime       | not null         |
 | updatedAt      | datetime       | not null         |
