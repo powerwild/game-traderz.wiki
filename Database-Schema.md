@@ -1,4 +1,5 @@
-![Untitled (1)](https://user-images.githubusercontent.com/92146309/158253970-db9ea928-21d7-437f-8105-86b4b395f290.png)
+![Untitled (2)](https://user-images.githubusercontent.com/92146309/158262813-a8afacf8-b419-4eb1-a59d-52675d315e7c.png)
+
 
 
 # Users
@@ -20,6 +21,7 @@
 | description    | string         | not null         |
 | user_id        | integer        | not null, FK(user)|
 | copies         | integer        | not null         |
+| console        | string         | not null         |
 | genre          | string         | not null         |
 | copies_avail   | integer        | not null         |
 | createdAt      | datetime       | not null         |
