@@ -5,8 +5,8 @@
 | column name    | data type      |  details         |
 |----------------|----------------|------------------|
 | id             | integer        | not null, PK     |
-| username       | string(25)     | not null, unique |
-| email          | string(255)    | not null, unique |
+| username       | string         | not null, unique |
+| email          | string         | not null, unique |
 | hashed_password| binary string  | not null         |
 | created_at     | datetime       | not null         |
 
