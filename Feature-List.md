@@ -5,7 +5,7 @@
    * update games in their library to correct bad data
    * delete games in their library to not trade them anymore
 
-# 2. Trades (CRU)
+# 2. Trades (CRUD)
  ### Logged in Users can
    * create a trade request to trade a game with another user
    * view all trades in progress and past accepted trades
