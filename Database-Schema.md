@@ -30,11 +30,11 @@
 |----------------|----------------|------------------|
 | id             | integer        | not null, PK     |
 | req_id         | integer        | not null, FK(user)|
-| rec_id         | integer        | not null, FK(user)|
+| rec_id         | integer        | FK(user)         |
 | req_game_id    | integer        | not null, FK(game)|
-| rec_game_id    | integer        | not null, FK(game)|
+| rec_game_id    | integer        | FK(game)         |
 | status         | string         | not null         |
-| req_returned   | boolean        | not null         |
-| rec_returned   | boolean        | not null         |
+| req_returned   | boolean        |                  |
+| rec_returned   | boolean        |                  |
 | created_at     | datetime       | not null         |
 | updatedAt      | datetime       | not null         |
