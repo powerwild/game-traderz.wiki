@@ -5,7 +5,8 @@
  * '/users/logout'
 
 # Gamers
- * '/gamers/ [get, post]'
+ * '/gamers/ [get]'
+ * '/gamers/ [post]'
  * '/gamers/:gameId [put]'
  * '/gamers/:gameId [delete]'
 
