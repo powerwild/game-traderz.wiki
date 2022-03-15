@@ -12,5 +12,6 @@
 # Trades
  * '/trades/ [get]'
  * '/trades/ [post]'
+ * '/trades/ [put]'
  * '/trades/:tradeId [put]'
  * '/trades/:tradeId [delete]'
