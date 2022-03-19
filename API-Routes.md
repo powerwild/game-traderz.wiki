@@ -10,6 +10,12 @@
  * '/gamers/:gameId [put]'
  * '/gamers/:gameId [delete]'
 
+# Reviews
+ * '/reviews/ [get]'
+ * '/reviews/ [post]'
+ * '/reviews/:review_id [put]'
+ * '/reviews/:review_id [delete]'
+
 # Trades
  * '/trades/ [get]'
  * '/trades/ [post]'
