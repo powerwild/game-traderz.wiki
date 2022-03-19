@@ -4,6 +4,6 @@
 
 * '/gamers/:id'
 
-* '/trades'
+* '/filter/:param'
 
 * '/not-found'
