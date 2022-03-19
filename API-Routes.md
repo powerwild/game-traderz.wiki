@@ -7,8 +7,8 @@
 # Gamers
  * '/gamers/ [get]'
  * '/gamers/ [post]'
- * '/gamers/:gameId [put]'
- * '/gamers/:gameId [delete]'
+ * '/gamers/:game_id [put]'
+ * '/gamers/:game_id [delete]'
 
 # Reviews
  * '/reviews/ [get]'
@@ -19,6 +19,6 @@
 # Trades
  * '/trades/ [get]'
  * '/trades/ [post]'
- * '/trades/ [put]'
- * '/trades/:tradeId [put]'
- * '/trades/:tradeId [delete]'
+ * '/trades/:trade_id [put]'
+ * '/trades/:trade_id [patch]'
+ * '/trades/:trade_id [delete]'
