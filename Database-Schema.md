@@ -27,6 +27,15 @@
 | createdAt      | datetime       | not null         |
 | updatedAt      | datetime       | not null         |
 
+# Reviews
+| column name    | data type      |  details         |
+|----------------|----------------|------------------|
+| id             | integer        | not null, PK     |
+| userId         | integer        | not null, FK(users)
+| gamerId        | integer        | not null, FK(users)
+| review         | string         | not null         |
+
+
 
 # Trades
 | column name    | data type      |  details         |
