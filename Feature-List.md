@@ -5,7 +5,7 @@
    * update games in their library to correct bad data
    * delete games in their library to not trade them anymore
 
-# 2. Games (CRUD)
+# 2. Reviews (CRUD)
  ### Logged in Users can
    * create reviews for gamers
    * view all of the reviews left for gamers
